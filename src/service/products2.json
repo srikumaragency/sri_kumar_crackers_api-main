@@ -1,0 +1,1164 @@
+{
+    "Sheet1": [
+        {
+            "Serial_No": "1",
+            "Category_Order": "1",
+            "Category_Code": "SOU",
+            "Is_Disc_Applicable": "Y",
+            "Category": "ONE SOUND CRACKERS",
+            "Detail": "3 1/2\" Lakshmi",
+            "Rate": "30",
+            "Discounted_Price": "10.5",
+            "Image": "1.jpg"
+        },
+        {
+            "Serial_No": "2",
+            "Detail": "2 3/4\" Kuruvi",
+            "Rate": "22",
+            "Discounted_Price": "7.7",
+            "Image": "2.jpg"
+        },
+        {
+            "Serial_No": "3",
+            "Detail": "4\" Lakshmi Gold",
+            "Rate": "45",
+            "Discounted_Price": "15.75",
+            "Image": "3.jpg"
+        },
+        {
+            "Serial_No": "4",
+            "Detail": "4\" Lakshmi Deluxe",
+            "Rate": "73",
+            "Discounted_Price": "25.55",
+            "Image": "4.jpg"
+        },
+        {
+            "Serial_No": "5",
+            "Detail": "Krishna",
+            "Rate": "76",
+            "Discounted_Price": "26.6",
+            "Image": "5.jpg"
+        },
+        {
+            "Serial_No": "6",
+            "Detail": "Parrot",
+            "Rate": "120",
+            "Discounted_Price": "42",
+            "Image": "6.jpg"
+        },
+        {
+            "Serial_No": "7",
+            "Detail": "Bahubali",
+            "Rate": "259",
+            "Discounted_Price": "90.65",
+            "Image": "7.jpg"
+        },
+        {
+            "Serial_No": "8",
+            "Detail": "Gold Singam",
+            "Rate": "180",
+            "Discounted_Price": "63",
+            "Image": "8.jpg"
+        },
+        {
+            "Serial_No": "9",
+            "Detail": "Paper Bomb 1/4 kg",
+            "Rate": "140",
+            "Discounted_Price": "49",
+            "Image": "9.jpg"
+        },
+        {
+            "Serial_No": "10",
+            "Detail": "Paper Bomb 1 kg",
+            "Rate": "440",
+            "Discounted_Price": "154",
+            "Image": "10.jpg"
+        },
+        {
+            "Serial_No": "11",
+            "Detail": "Colour Paper Bomb",
+            "Rate": "160",
+            "Discounted_Price": "56",
+            "Image": "11.jpg"
+        },
+        {
+            "Serial_No": "12",
+            "Detail": "2 Sound",
+            "Rate": "60",
+            "Discounted_Price": "21",
+            "Image": "12.jpg"
+        },
+        {
+            "Serial_No": "13",
+            "Category_Order": "2",
+            "Category_Code": "ELE",
+            "Is_Disc_Applicable": "Y",
+            "Category": "ELECTRIC CRACKERS",
+            "Detail": "28 Giant",
+            "Rate": "54",
+            "Discounted_Price": "18.9",
+            "Image": "13.jpg"
+        },
+        {
+            "Serial_No": "14",
+            "Detail": "56 Giant",
+            "Rate": "108",
+            "Discounted_Price": "37.8",
+            "Image": "14.jpg"
+        },
+        {
+            "Serial_No": "15",
+            "Detail": "Mini Bijili",
+            "Rate": "55",
+            "Discounted_Price": "19.25",
+            "Image": "15.jpg"
+        },
+        {
+            "Serial_No": "16",
+            "Detail": "Red Bijili",
+            "Rate": "85",
+            "Discounted_Price": "29.75",
+            "Image": "16.jpg"
+        },
+        {
+            "Serial_No": "17",
+            "Detail": "Stipped Bijili",
+            "Rate": "90",
+            "Discounted_Price": "31.5",
+            "Image": "17.jpg"
+        },
+        {
+            "Serial_No": "18",
+            "Category_Order": "3",
+            "Category_Code": "DXE",
+            "Is_Disc_Applicable": "Y",
+            "Category": "DELUXE CRACKERS",
+            "Detail": "28 Chorsa",
+            "Rate": "51",
+            "Discounted_Price": "17.85",
+            "Image": "18.jpg"
+        },
+        {
+            "Serial_No": "19",
+            "Detail": "50 Deluxe",
+            "Rate": "247",
+            "Discounted_Price": "86.45",
+            "Image": "19.jpg"
+        },
+        {
+            "Serial_No": "20",
+            "Detail": "100 Deluxe",
+            "Rate": "488",
+            "Discounted_Price": "170.8",
+            "Image": "20.jpg"
+        },
+        {
+            "Serial_No": "21",
+            "Category_Order": "4",
+            "Category_Code": "LAR",
+            "Is_Disc_Applicable": "Y",
+            "Category": "GARLAND CRACKERS",
+            "Detail": "100 Flash",
+            "Rate": "104",
+            "Discounted_Price": "36.4",
+            "Image": "21.jpg"
+        },
+        {
+            "Serial_No": "22",
+            "Detail": "200 Flash",
+            "Rate": "208",
+            "Discounted_Price": "72.8",
+            "Image": "22.jpg"
+        },
+        {
+            "Serial_No": "23",
+            "Detail": "300 Flash",
+            "Rate": "312",
+            "Discounted_Price": "109.2",
+            "Image": "23.jpg"
+        },
+        {
+            "Serial_No": "24",
+            "Detail": "600 Flash",
+            "Rate": "624",
+            "Discounted_Price": "218.4",
+            "Image": "24.jpg"
+        },
+        {
+            "Serial_No": "25",
+            "Detail": "1000 Flash",
+            "Rate": "520",
+            "Discounted_Price": "182",
+            "Image": "25.jpg"
+        },
+        {
+            "Serial_No": "26",
+            "Detail": "2000 Flash",
+            "Rate": "1040",
+            "Discounted_Price": "364",
+            "Image": "26.jpg"
+        },
+        {
+            "Serial_No": "27",
+            "Detail": "5000 Flash",
+            "Rate": "2600",
+            "Discounted_Price": "910",
+            "Image": "27.jpg"
+        },
+        {
+            "Serial_No": "28",
+            "Detail": "10000 Flash",
+            "Rate": "5200",
+            "Discounted_Price": "1820",
+            "Image": "28.jpg"
+        },
+        {
+            "Serial_No": "29",
+            "Detail": "1000 Light",
+            "Rate": "880",
+            "Discounted_Price": "308",
+            "Image": "29.jpg"
+        },
+        {
+            "Serial_No": "30",
+            "Detail": "5000 Light",
+            "Rate": "4400",
+            "Discounted_Price": "1540",
+            "Image": "30.jpg"
+        },
+        {
+            "Serial_No": "31",
+            "Detail": "10000 Light",
+            "Rate": "8800",
+            "Discounted_Price": "3080",
+            "Image": "31.jpg"
+        },
+        {
+            "Serial_No": "32",
+            "Category_Order": "5",
+            "Category_Code": "CHK",
+            "Is_Disc_Applicable": "Y",
+            "Category": "GROUND CHAKKARS",
+            "Detail": "Ground Chakkar Big",
+            "Piece": "(10 Pcs)",
+            "Rate": "83",
+            "Discounted_Price": "29.05",
+            "Image": "32.jpg"
+        },
+        {
+            "Serial_No": "33",
+            "Detail": "Ground Chakkar",
+            "Piece": "(25 Pcs)",
+            "Rate": "210",
+            "Discounted_Price": "73.5",
+            "Image": "33.jpg"
+        },
+        {
+            "Serial_No": "34",
+            "Detail": "Ground Chakkar Ashoka",
+            "Rate": "128",
+            "Discounted_Price": "44.8",
+            "Image": "34.jpg"
+        },
+        {
+            "Serial_No": "35",
+            "Detail": "Ground Chakkar Special",
+            "Rate": "160",
+            "Discounted_Price": "56",
+            "Image": "35.jpg"
+        },
+        {
+            "Serial_No": "36",
+            "Detail": "Ground Chakkar Deluxe",
+            "Rate": "300",
+            "Discounted_Price": "105",
+            "Image": "36.jpg"
+        },
+        {
+            "Serial_No": "37",
+            "Category_Order": "6",
+            "Category_Code": "FLO",
+            "Is_Disc_Applicable": "Y",
+            "Category": "FLOWER POTS",
+            "Detail": "Flower Pots Small",
+            "Rate": "120",
+            "Discounted_Price": "42",
+            "Image": "37.jpg"
+        },
+        {
+            "Serial_No": "38",
+            "Detail": "Flower Pots Big",
+            "Rate": "163",
+            "Discounted_Price": "57.05",
+            "Image": "38.jpg"
+        },
+        {
+            "Serial_No": "39",
+            "Detail": "Flower Pots Special",
+            "Rate": "206",
+            "Discounted_Price": "72.1",
+            "Image": "39.jpg"
+        },
+        {
+            "Serial_No": "40",
+            "Detail": "Flower Pots Ashoka",
+            "Rate": "295",
+            "Discounted_Price": "103.25",
+            "Image": "40.jpg"
+        },
+        {
+            "Serial_No": "41",
+            "Detail": "Flower Pots Deluxe",
+            "Piece": "(5 Pcs)",
+            "Rate": "330",
+            "Discounted_Price": "115.5",
+            "Image": "41.jpg"
+        },
+        {
+            "Serial_No": "42",
+            "Detail": "Color Koti",
+            "Rate": "450",
+            "Discounted_Price": "157.5",
+            "Image": "42.jpg"
+        },
+        {
+            "Serial_No": "43",
+            "Detail": "Gypsy",
+            "Rate": "408",
+            "Discounted_Price": "142.8",
+            "Image": "43.jpg"
+        },
+        {
+            "Serial_No": "44",
+            "Detail": "Tri Color Fountain",
+            "Rate": "680",
+            "Discounted_Price": "238",
+            "Image": "44.jpg"
+        },
+        {
+            "Serial_No": "45",
+            "Category_Order": "7",
+            "Category_Code": "BOM",
+            "Is_Disc_Applicable": "Y",
+            "Category": "BOMB",
+            "Detail": "Hydro Bomb",
+            "Rate": "152",
+            "Discounted_Price": "53.2",
+            "Image": "45.jpg"
+        },
+        {
+            "Serial_No": "46",
+            "Detail": "King of King",
+            "Rate": "218",
+            "Discounted_Price": "76.3",
+            "Image": "46.jpg"
+        },
+        {
+            "Serial_No": "47",
+            "Detail": "Classic Bomb",
+            "Rate": "265",
+            "Discounted_Price": "92.75",
+            "Image": "47.jpg"
+        },
+        {
+            "Serial_No": "48",
+            "Detail": "Terminator",
+            "Rate": "370",
+            "Discounted_Price": "129.5",
+            "Image": "48.jpg"
+        },
+        {
+            "Serial_No": "49",
+            "Detail": "Bullet Bomb",
+            "Rate": "54",
+            "Discounted_Price": "18.9",
+            "Image": "49.jpg"
+        },
+        {
+            "Serial_No": "50",
+            "Category_Order": "8",
+            "Category_Code": "ROC",
+            "Is_Disc_Applicable": "Y",
+            "Category": "ROCKETS",
+            "Detail": "Baby Rocket",
+            "Rate": "97",
+            "Discounted_Price": "33.95",
+            "Image": "50.jpg"
+        },
+        {
+            "Serial_No": "51",
+            "Detail": "Rocket Bomb",
+            "Rate": "132",
+            "Discounted_Price": "46.2",
+            "Image": "51.jpg"
+        },
+        {
+            "Serial_No": "52",
+            "Detail": "Color Rocket",
+            "Rate": "144",
+            "Discounted_Price": "50.4",
+            "Image": "52.jpg"
+        },
+        {
+            "Serial_No": "53",
+            "Detail": "Lunik Rocket",
+            "Rate": "290",
+            "Discounted_Price": "101.5",
+            "Image": "53.jpg"
+        },
+        {
+            "Serial_No": "54",
+            "Detail": "2 Sound Rocket",
+            "Rate": "310",
+            "Discounted_Price": "108.5",
+            "Image": "54.jpg"
+        },
+        {
+            "Serial_No": "55",
+            "Detail": "Whistling Rocket",
+            "Rate": "382",
+            "Discounted_Price": "133.7",
+            "Image": "55.jpg"
+        },
+        {
+            "Serial_No": "56",
+            "Category_Order": "9",
+            "Category_Code": "CAN",
+            "Is_Disc_Applicable": "Y",
+            "Category": "CANDLES",
+            "Detail": "1 1/2\" Twinkling Star",
+            "Rate": "65",
+            "Discounted_Price": "22.75",
+            "Image": "56.jpg"
+        },
+        {
+            "Serial_No": "57",
+            "Detail": "4\" Twinkling Star",
+            "Rate": "160",
+            "Discounted_Price": "56",
+            "Image": "57.jpg"
+        },
+        {
+            "Serial_No": "58",
+            "Detail": "Navrang Pencil",
+            "Rate": "266",
+            "Discounted_Price": "93.1",
+            "Image": "58.jpg"
+        },
+        {
+            "Serial_No": "59",
+            "Detail": "10\" Color Pencil",
+            "Rate": "124",
+            "Discounted_Price": "43.4",
+            "Image": "59.jpg"
+        },
+        {
+            "Serial_No": "60",
+            "Detail": "12\" Color Pencil",
+            "Rate": "181",
+            "Discounted_Price": "63.35",
+            "Image": "60.jpg"
+        },
+        {
+            "Serial_No": "61",
+            "Detail": "Selfie Stick",
+            "Rate": "300",
+            "Discounted_Price": "105",
+            "Image": "61.jpg"
+        },
+        {
+            "Serial_No": "62",
+            "Category_Order": "10",
+            "Category_Code": "KID",
+            "Is_Disc_Applicable": "Y",
+            "Category": "KIDS SPECIAL FOUNTAINS",
+            "Detail": "Kit Kat",
+            "Piece": "(10 Pcs)",
+            "Rate": "70",
+            "Discounted_Price": "24.5",
+            "Image": "62.jpg"
+        },
+        {
+            "Serial_No": "63",
+            "Detail": "Electric Stone",
+            "Rate": "69",
+            "Discounted_Price": "24.15",
+            "Image": "63.jpg"
+        },
+        {
+            "Serial_No": "64",
+            "Detail": "Emerald",
+            "Rate": "499",
+            "Discounted_Price": "174.65",
+            "Image": "64.jpg"
+        },
+        {
+            "Serial_No": "65",
+            "Detail": "Mini Bulls",
+            "Rate": "114",
+            "Discounted_Price": "39.9",
+            "Image": "65.jpg"
+        },
+        {
+            "Serial_No": "66",
+            "Detail": "Disco Shower",
+            "Piece": "(5 Pcs)",
+            "Rate": "240",
+            "Discounted_Price": "84",
+            "Image": "66.jpg"
+        },
+        {
+            "Serial_No": "67",
+            "Detail": "Ganga Jamuna",
+            "Piece": "(5 Pcs)",
+            "Rate": "170",
+            "Discounted_Price": "59.5",
+            "Image": "67.jpg"
+        },
+        {
+            "Serial_No": "68",
+            "Detail": "Peacock",
+            "Rate": "480",
+            "Discounted_Price": "168",
+            "Image": "68.jpg"
+        },
+        {
+            "Serial_No": "69",
+            "Detail": "Peacock Bada",
+            "Rate": "700",
+            "Discounted_Price": "245",
+            "Image": "69.jpg"
+        },
+        {
+            "Serial_No": "70",
+            "Detail": "Siren",
+            "Rate": "400",
+            "Discounted_Price": "140",
+            "Image": "70.jpg"
+        },
+        {
+            "Serial_No": "71",
+            "Detail": "Dancing Butterfly",
+            "Piece": "(10 Pcs)",
+            "Rate": "180",
+            "Discounted_Price": "63",
+            "Image": "71.jpg"
+        },
+        {
+            "Serial_No": "72",
+            "Detail": "Butterfly Wings Fighter",
+            "Piece": "(10 Pcs)",
+            "Rate": "198",
+            "Discounted_Price": "69.3",
+            "Image": "72.jpg"
+        },
+        {
+            "Serial_No": "73",
+            "Detail": "Top Gun",
+            "Piece": "(5 Pcs)",
+            "Rate": "520",
+            "Discounted_Price": "182",
+            "Image": "73.jpg"
+        },
+        {
+            "Serial_No": "74",
+            "Detail": "Toy Gun",
+            "Piece": "(2 Pcs)",
+            "Rate": "450",
+            "Discounted_Price": "157.5",
+            "Image": "74.jpg"
+        },
+        {
+            "Serial_No": "75",
+            "Detail": "Helicopter",
+            "Piece": "(5 Pcs)",
+            "Rate": "300",
+            "Discounted_Price": "105",
+            "Image": "75.jpg"
+        },
+        {
+            "Serial_No": "76",
+            "Detail": "Drone",
+            "Piece": "(5 Pcs)",
+            "Rate": "520",
+            "Discounted_Price": "182",
+            "Image": "76.jpg"
+        },
+        {
+            "Serial_No": "77",
+            "Detail": "Bambaram/Spinning Top",
+            "Piece": "(5 Pcs)",
+            "Rate": "240",
+            "Discounted_Price": "84",
+            "Image": "77.jpg"
+        },
+        {
+            "Serial_No": "78",
+            "Detail": "Magic Show",
+            "Piece": "(2 Pcs)",
+            "Rate": "755",
+            "Discounted_Price": "264.25",
+            "Image": "78.jpg"
+        },
+        {
+            "Serial_No": "79",
+            "Detail": "Color Cone",
+            "Piece": "(2 Pcs)",
+            "Rate": "780",
+            "Discounted_Price": "273",
+            "Image": "79.jpg"
+        },
+        {
+            "Serial_No": "80",
+            "Detail": "White House",
+            "Rate": "320",
+            "Discounted_Price": "112",
+            "Image": "80.jpg"
+        },
+        {
+            "Serial_No": "81",
+            "Detail": "Photo Flash",
+            "Piece": "(5 Pcs)",
+            "Rate": "200",
+            "Discounted_Price": "70",
+            "Image": "81.jpg"
+        },
+        {
+            "Serial_No": "82",
+            "Detail": "Jasmine Gudya",
+            "Rate": "1030",
+            "Discounted_Price": "360.5",
+            "Image": "82.jpg"
+        },
+        {
+            "Serial_No": "83",
+            "Detail": "Lolly Pop",
+            "Piece": "(3 Pcs)",
+            "Rate": "425",
+            "Discounted_Price": "148.75",
+            "Image": "83.jpg"
+        },
+        {
+            "Serial_No": "84",
+            "Detail": "Penta Magic Park",
+            "Rate": "520",
+            "Discounted_Price": "182",
+            "Image": "84.jpg"
+        },
+        {
+            "Serial_No": "85",
+            "Detail": "Mega Show",
+            "Rate": "390",
+            "Discounted_Price": "136.5",
+            "Image": "85.jpg"
+        },
+        {
+            "Serial_No": "86",
+            "Detail": "Royal Jasmine",
+            "Rate": "410",
+            "Discounted_Price": "143.5",
+            "Image": "86.jpg"
+        },
+        {
+            "Serial_No": "87",
+            "Detail": "Fantasy Color Sizzling",
+            "Rate": "680",
+            "Discounted_Price": "238",
+            "Image": "87.jpg"
+        },
+        {
+            "Serial_No": "88",
+            "Detail": "Old is Gold - Kushi",
+            "Piece": "(25 Pcs)",
+            "Rate": "414",
+            "Discounted_Price": "144.9",
+            "Image": "88.jpg"
+        },
+        {
+            "Serial_No": "89",
+            "Detail": "Tin Beer",
+            "Rate": "330",
+            "Discounted_Price": "115.5",
+            "Image": "89.jpg"
+        },
+        {
+            "Serial_No": "90",
+            "Detail": "Water Queen",
+            "Rate": "435",
+            "Discounted_Price": "152.25",
+            "Image": "90.jpg"
+        },
+        {
+            "Serial_No": "91",
+            "Detail": "Cocktail",
+            "Piece": "(1 Pcs)",
+            "Rate": "489",
+            "Discounted_Price": "171.15",
+            "Image": "91.jpg"
+        },
+        {
+            "Serial_No": "92",
+            "Detail": "Rocktail",
+            "Piece": "(1 Pcs)",
+            "Rate": "840",
+            "Discounted_Price": "294",
+            "Image": "92.jpg"
+        },
+        {
+            "Serial_No": "93",
+            "Detail": "Money Bank",
+            "Rate": "134",
+            "Discounted_Price": "46.9",
+            "Image": "93.jpg"
+        },
+        {
+            "Serial_No": "94",
+            "Detail": "4*4 Wheel",
+            "Piece": "(5 Pcs)",
+            "Rate": "390",
+            "Discounted_Price": "136.5",
+            "Image": "94.jpg"
+        },
+        {
+            "Serial_No": "95",
+            "Detail": "Angry Bird",
+            "Rate": "130",
+            "Discounted_Price": "45.5",
+            "Image": "95.jpg"
+        },
+        {
+            "Serial_No": "96",
+            "Detail": "Electric Stone",
+            "Rate": "69",
+            "Discounted_Price": "24.15",
+            "Image": "96.jpg"
+        },
+        {
+            "Serial_No": "97",
+            "Detail": "Rainbow Color Smoke",
+            "Piece": "(3 Pcs)",
+            "Rate": "480",
+            "Discounted_Price": "168",
+            "Image": "97.jpg"
+        },
+        {
+            "Serial_No": "98",
+            "Detail": "Rainbow Color Deluxe",
+            "Rate": "650",
+            "Discounted_Price": "227.5",
+            "Image": "98.jpg"
+        },
+        {
+            "Serial_No": "99",
+            "Detail": "Magical Shower \n (Red/Green/Silver/Gold)",
+            "Piece": "(5 Pcs)",
+            "Rate": "487",
+            "Discounted_Price": "170.45",
+            "Image": "99.jpg"
+        },
+        {
+            "Serial_No": "100",
+            "Detail": "Marvellous Shower \n (Red/Green/Silver/Gold)",
+            "Piece": "(5 Pcs)",
+            "Rate": "598",
+            "Discounted_Price": "209.3",
+            "Image": "100.jpg"
+        },
+        {
+            "Serial_No": "101",
+            "Category_Order": "11",
+            "Category_Code": "SKY",
+            "Is_Disc_Applicable": "Y",
+            "Category": "SKY SHOTS",
+            "Detail": "Chotta Fancy",
+            "Rate": "140",
+            "Discounted_Price": "49",
+            "Image": "101.jpg"
+        },
+        {
+            "Serial_No": "102",
+            "Detail": "1\" Aerial Fancy",
+            "Rate": "212",
+            "Discounted_Price": "74.2",
+            "Image": "102.jpg"
+        },
+        {
+            "Serial_No": "103",
+            "Detail": "2\" Fancy",
+            "Rate": "290",
+            "Discounted_Price": "101.5",
+            "Image": "103.jpg"
+        },
+        {
+            "Serial_No": "104",
+            "Detail": "2\" Fancy Double Ball",
+            "Rate": "640",
+            "Discounted_Price": "224",
+            "Image": "104.jpg"
+        },
+        {
+            "Serial_No": "105",
+            "Detail": "3\" Fancy",
+            "Rate": "635",
+            "Discounted_Price": "222.25",
+            "Image": "105.jpg"
+        },
+        {
+            "Serial_No": "106",
+            "Detail": "3 1/2\" Fancy",
+            "Rate": "1080",
+            "Discounted_Price": "378",
+            "Image": "106.jpg"
+        },
+        {
+            "Serial_No": "107",
+            "Detail": "3 1/2\" Fancy Double Ball",
+            "Rate": "1445",
+            "Discounted_Price": "505.75",
+            "Image": "107.jpg"
+        },
+        {
+            "Serial_No": "108",
+            "Detail": "3 1/2\" Triple Ball",
+            "Rate": "2100",
+            "Discounted_Price": "735",
+            "Image": "108.jpg"
+        },
+        {
+            "Serial_No": "109",
+            "Detail": "3 1/2\" 7 Step",
+            "Rate": "1145",
+            "Discounted_Price": "400.75",
+            "Image": "109.jpg"
+        },
+        {
+            "Serial_No": "110",
+            "Detail": "4\" Fancy",
+            "Rate": "1180",
+            "Discounted_Price": "413",
+            "Image": "110.jpg"
+        },
+        {
+            "Serial_No": "111",
+            "Detail": "4\" Fancy Victory",
+            "Piece": "(2 Pcs)",
+            "Rate": "1285",
+            "Discounted_Price": "449.75",
+            "Image": "111.jpg"
+        },
+        {
+            "Serial_No": "112",
+            "Detail": "4\" Fancy Window Pack",
+            "Piece": "(2 Pcs)",
+            "Rate": "2256",
+            "Discounted_Price": "789.6",
+            "Image": "112.jpg"
+        },
+        {
+            "Serial_No": "113",
+            "Detail": "5\" Fancy",
+            "Rate": "1892",
+            "Discounted_Price": "662.2",
+            "Image": "113.jpg"
+        },
+        {
+            "Serial_No": "114",
+            "Category_Order": "12",
+            "Category_Code": "RPT",
+            "Is_Disc_Applicable": "Y",
+            "Category": "REPEATING SHOTS",
+            "Detail": "7 Shot Color",
+            "Piece": "(5 Pcs)",
+            "Rate": "250",
+            "Discounted_Price": "87.5",
+            "Image": "114.jpg"
+        },
+        {
+            "Serial_No": "115",
+            "Detail": "12 Shot Multi Color",
+            "Rate": "372",
+            "Discounted_Price": "130.2",
+            "Image": "115.jpg"
+        },
+        {
+            "Serial_No": "116",
+            "Detail": "12 Shot Crackling",
+            "Rate": "412",
+            "Discounted_Price": "144.2",
+            "Image": "116.jpg"
+        },
+        {
+            "Serial_No": "117",
+            "Detail": "30 Shot",
+            "Rate": "1160",
+            "Discounted_Price": "406",
+            "Image": "117.jpg"
+        },
+        {
+            "Serial_No": "118",
+            "Detail": "30 Shot Crackling",
+            "Rate": "1840",
+            "Discounted_Price": "644",
+            "Image": "118.jpg"
+        },
+        {
+            "Serial_No": "119",
+            "Detail": "60 Shot",
+            "Rate": "2310",
+            "Discounted_Price": "808.5",
+            "Image": "119.jpg"
+        },
+        {
+            "Serial_No": "120",
+            "Detail": "60 Shot Crackling",
+            "Rate": "3600",
+            "Discounted_Price": "1260",
+            "Image": "120.jpg"
+        },
+        {
+            "Serial_No": "121",
+            "Detail": "120 Shot",
+            "Rate": "4620",
+            "Discounted_Price": "1617",
+            "Image": "121.jpg"
+        },
+        {
+            "Serial_No": "122",
+            "Detail": "240 Shot",
+            "Rate": "9240",
+            "Discounted_Price": "3234",
+            "Image": "122.jpg"
+        },
+        {
+            "Serial_No": "123",
+            "Detail": "25 Shot",
+            "Rate": "660",
+            "Discounted_Price": "231",
+            "Image": "123.jpg"
+        },
+        {
+            "Serial_No": "124",
+            "Detail": "50 Shot",
+            "Rate": "1320",
+            "Discounted_Price": "462",
+            "Image": "124.jpg"
+        },
+        {
+            "Serial_No": "125",
+            "Detail": "100 Shot",
+            "Rate": "2640",
+            "Discounted_Price": "924",
+            "Image": "125.jpg"
+        },
+        {
+            "Serial_No": "126",
+            "Category_Order": "13",
+            "Category_Code": "SPA",
+            "Is_Disc_Applicable": "Y",
+            "Category": "SPARKLERS",
+            "Detail": "7 Cm Electric Sparklers",
+            "Rate": "27",
+            "Discounted_Price": "9.45",
+            "Image": "126.jpg"
+        },
+        {
+            "Serial_No": "127",
+            "Detail": "7 Cm Colour Sparklers",
+            "Rate": "30",
+            "Discounted_Price": "10.5",
+            "Image": "127.jpg"
+        },
+        {
+            "Serial_No": "128",
+            "Detail": "7 Cm Green Sparklers",
+            "Rate": "32",
+            "Discounted_Price": "11.2",
+            "Image": "128.jpg"
+        },
+        {
+            "Serial_No": "129",
+            "Detail": "7 Cm Red Sparklers",
+            "Rate": "38",
+            "Discounted_Price": "13.3",
+            "Image": "129.jpg"
+        },
+        {
+            "Serial_No": "130",
+            "Detail": "10 Cm Electric Sparklers",
+            "Rate": "46",
+            "Discounted_Price": "16.1",
+            "Image": "130.jpg"
+        },
+        {
+            "Serial_No": "131",
+            "Detail": "10 Cm Colour Sparklers",
+            "Rate": "55",
+            "Discounted_Price": "19.25",
+            "Image": "131.jpg"
+        },
+        {
+            "Serial_No": "132",
+            "Detail": "10 Cm Green Sparklers",
+            "Rate": "60",
+            "Discounted_Price": "21",
+            "Image": "132.jpg"
+        },
+        {
+            "Serial_No": "133",
+            "Detail": "10 Cm Red Sparklers",
+            "Rate": "65",
+            "Discounted_Price": "22.75",
+            "Image": "133.jpg"
+        },
+        {
+            "Serial_No": "134",
+            "Detail": "12 Cm Electric Sparklers",
+            "Rate": "75",
+            "Discounted_Price": "26.25",
+            "Image": "134.jpg"
+        },
+        {
+            "Serial_No": "135",
+            "Detail": "12 Cm Colour Sparklers",
+            "Rate": "85",
+            "Discounted_Price": "29.75",
+            "Image": "135.jpg"
+        },
+        {
+            "Serial_No": "136",
+            "Detail": "12 Cm Green Sparklers",
+            "Rate": "95",
+            "Discounted_Price": "33.25",
+            "Image": "136.jpg"
+        },
+        {
+            "Serial_No": "137",
+            "Detail": "12 Cm Red Sparklers",
+            "Rate": "99",
+            "Discounted_Price": "34.65",
+            "Image": "137.jpg"
+        },
+        {
+            "Serial_No": "138",
+            "Detail": "15 Cm Electric Sparklers",
+            "Rate": "100",
+            "Discounted_Price": "35",
+            "Image": "138.jpg"
+        },
+        {
+            "Serial_No": "139",
+            "Detail": "15 Cm Colour Sparklers",
+            "Rate": "115",
+            "Discounted_Price": "40.25",
+            "Image": "139.jpg"
+        },
+        {
+            "Serial_No": "140",
+            "Detail": "15 Cm Green Sparklers",
+            "Rate": "120",
+            "Discounted_Price": "42",
+            "Image": "140.jpg"
+        },
+        {
+            "Serial_No": "141",
+            "Detail": "15 Cm Red Sparklers",
+            "Rate": "130",
+            "Discounted_Price": "45.5",
+            "Image": "141.jpg"
+        },
+        {
+            "Serial_No": "142",
+            "Detail": "30 Cm Electric Sparklers",
+            "Rate": "100",
+            "Discounted_Price": "35",
+            "Image": "142.jpg"
+        },
+        {
+            "Serial_No": "143",
+            "Detail": "30 Cm Colour Sparklers",
+            "Rate": "115",
+            "Discounted_Price": "40.25",
+            "Image": "143.jpg"
+        },
+        {
+            "Serial_No": "144",
+            "Detail": "30 Cm Green Sparklers",
+            "Rate": "120",
+            "Discounted_Price": "42",
+            "Image": "144.jpg"
+        },
+        {
+            "Serial_No": "145",
+            "Detail": "30 Cm Red Sparklers",
+            "Rate": "130",
+            "Discounted_Price": "45.5",
+            "Image": "145.jpg"
+        },
+        {
+            "Serial_No": "146",
+            "Detail": "50 Cm Electric Spark",
+            "Piece": "(5 Pcs)",
+            "Rate": "430",
+            "Discounted_Price": "150.5",
+            "Image": "146.jpg"
+        },
+        {
+            "Serial_No": "147",
+            "Detail": "50 Cm Colour Spark",
+            "Piece": "(5 Pcs)",
+            "Rate": "520",
+            "Discounted_Price": "182",
+            "Image": "147.jpg"
+        },
+        {
+            "Serial_No": "148",
+            "Category_Order": "14",
+            "Category_Code": "COL",
+            "Is_Disc_Applicable": "N",
+            "Category": "COLOR MATCHES",
+            "Detail": "Deluxe Colour Matches",
+            "Rate": "300",
+            "Discounted_Price": "105",
+            "Image": "148.jpg"
+        },
+        {
+            "Serial_No": "149",
+            "Detail": "Mega Colour Matches",
+            "Rate": "500",
+            "Discounted_Price": "175",
+            "Image": "149.jpg"
+        },
+        {
+            "Serial_No": "150",
+            "Detail": "Snake Serpant",
+            "Rate": "495",
+            "Discounted_Price": "173.25",
+            "Image": "150.jpg"
+        },
+        {
+            "Serial_No": "151",
+            "Category_Order": "15",
+            "Category_Code": "ROL",
+            "Is_Disc_Applicable": "N",
+            "Category": "ROLL CAPS",
+            "Detail": "Roll Cap",
+            "Rate": "200",
+            "Discounted_Price": "70",
+            "Image": "151.jpg"
+        },
+        {
+            "Serial_No": "152",
+            "Detail": "Roll Cap Deluxe",
+            "Rate": "380",
+            "Discounted_Price": "133",
+            "Image": "152.jpg"
+        },
+        {
+            "Serial_No": "153",
+            "Detail": "Bullet Cap",
+            "Rate": "500",
+            "Discounted_Price": "175",
+            "Image": "153.jpg"
+        }
+    ]
+}
